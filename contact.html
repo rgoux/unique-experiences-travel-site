@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Contact — Unique Experiences Travel</title>
+  <meta name="description" content="Contact Unique Experiences Travel with questions or trip ideas." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headerInner">
+      <a class="brand" href="index.html"><span class="mark"></span><span>Unique Experiences Travel</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="meeting.html">Book</a>
+        <a class="cta" href="contact.html" aria-current="page">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker"><span class="dot"></span> quick questions • trip ideas • pricing</div>
+        <div class="h1">Contact</div>
+        <p class="lede">This is a static site draft. The form below opens your email client to send a message to the owner.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="panel">
+          <div class="panelPad">
+            <form id="contactForm" class="form" data-owner-email="owner@example.com">
+              <div class="row2">
+                <div>
+                  <label for="c_name">Your name</label>
+                  <input id="c_name" name="name" autocomplete="name" placeholder="Jane Traveler" required />
+                </div>
+                <div>
+                  <label for="c_email">Your email</label>
+                  <input id="c_email" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required />
+                </div>
+              </div>
+
+              <div>
+                <label for="c_topic">Topic</label>
+                <input id="c_topic" name="topic" placeholder="Honeymoon planning" />
+              </div>
+
+              <div>
+                <label for="c_message">Message</label>
+                <textarea id="c_message" name="message" placeholder="Tell us where/when you want to go, budget range, and must-dos…" required></textarea>
+              </div>
+
+              <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center">
+                <button class="btn" type="submit">Send message</button>
+                <a class="btn secondary" href="meeting.html">Or book a call</a>
+              </div>
+
+              <p class="note">Owner email is currently set to <code>owner@example.com</code>. Tell me the real email and I’ll wire it in.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footerInner">
+      <div class="small">© <span id="y"></span> Unique Experiences Travel</div>
+      <div class="small">Prefer scheduling? <a href="meeting.html" style="text-decoration:underline">Book a call</a></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

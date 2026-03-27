@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Book a Meeting — Unique Experiences Travel</title>
+  <meta name="description" content="Request a travel planning appointment with Unique Experiences Travel." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headerInner">
+      <a class="brand" href="index.html"><span class="mark"></span><span>Unique Experiences Travel</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="meeting.html" aria-current="page">Book</a>
+        <a class="cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker"><span class="dot"></span> 30 min • planning call • no pressure</div>
+        <div class="h1">Book an appointment</div>
+        <p class="lede">This is a static-site booking request form. It will (1) download a calendar invite file and (2) open an email draft to the owner with the details.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="panel">
+          <div class="panelPad">
+            <form id="meetingForm" class="form" data-owner-email="owner@example.com">
+              <div class="row2">
+                <div>
+                  <label for="m_name">Your name</label>
+                  <input id="m_name" name="name" autocomplete="name" required />
+                </div>
+                <div>
+                  <label for="m_email">Your email</label>
+                  <input id="m_email" name="email" type="email" autocomplete="email" required />
+                </div>
+              </div>
+
+              <div>
+                <label for="m_type">Call type</label>
+                <select id="m_type" name="type">
+                  <option>Trip planning</option>
+                  <option>Honeymoon</option>
+                  <option>Group trip</option>
+                  <option>Quick question</option>
+                </select>
+              </div>
+
+              <div class="row2">
+                <div>
+                  <label for="m_date">Preferred date</label>
+                  <input id="m_date" name="date" type="date" required />
+                </div>
+                <div>
+                  <label for="m_time">Preferred time</label>
+                  <input id="m_time" name="time" type="time" required />
+                </div>
+              </div>
+
+              <div>
+                <label for="m_notes">Notes</label>
+                <textarea id="m_notes" name="notes" placeholder="Where are you thinking? Dates? Budget range? Must-dos?" ></textarea>
+              </div>
+
+              <div style="display:flex; gap:10px; flex-wrap:wrap; align-items:center">
+                <button class="btn" type="submit">Request appointment</button>
+                <a class="btn secondary" href="contact.html">Send a message instead</a>
+              </div>
+
+              <p class="note">Owner email is currently set to <code>owner@example.com</code>. If you have a Calendly link, send it to me and I’ll embed it here instead of email-based requests.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footerInner">
+      <div class="small">© <span id="y"></span> Unique Experiences Travel</div>
+      <div class="small"><a href="services.html" style="text-decoration:underline">Services</a> • <a href="destinations.html" style="text-decoration:underline">Destinations</a></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

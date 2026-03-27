@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Destinations — Unique Experiences Travel</title>
+  <meta name="description" content="A curated set of destination styles: city breaks, nature escapes, islands, and culture trips." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headerInner">
+      <a class="brand" href="index.html"><span class="mark"></span><span>Unique Experiences Travel</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html" aria-current="page">Destinations</a>
+        <a href="meeting.html">Book</a>
+        <a class="cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker"><span class="dot"></span> curated • flexible • not basic</div>
+        <div class="h1">Destinations (examples)</div>
+        <p class="lede">Tell us what you like (food, nature, history, beaches, nightlife, quiet) and we’ll build the right fit. Here are a few styles we often plan.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="grid3">
+          <div class="card">
+            <h3>City + day trips</h3>
+            <p>Walkable neighborhoods, great transit, and day trips that feel local—not bus-parking-lot vibes.</p>
+          </div>
+          <div class="card">
+            <h3>Coastal reset</h3>
+            <p>Beach towns, seafood, morning coffee walks, and one “wow” excursion.</p>
+          </div>
+          <div class="card">
+            <h3>Mountains & lakes</h3>
+            <p>Scenic stays, easy-to-moderate hikes, and comfort-forward lodging.</p>
+          </div>
+          <div class="card">
+            <h3>Food-first journeys</h3>
+            <p>Markets, tastings, chef’s counters, and reservations that are hard to get without help.</p>
+          </div>
+          <div class="card">
+            <h3>Culture & history</h3>
+            <p>Museums, architecture, guided walks, and time built in to actually absorb it.</p>
+          </div>
+          <div class="card">
+            <h3>Island hopping</h3>
+            <p>Ferries/planes timed correctly, fewer transfers, and maximum “I’m not stressed” energy.</p>
+          </div>
+        </div>
+
+        <div class="panel" style="margin-top:16px">
+          <div class="panelPad">
+            <div class="h2" style="margin:0 0 8px">Want us to recommend a destination?</div>
+            <p class="sub" style="margin:0">Book a quick call and we’ll propose a few directions with rough budgets and best times to go.</p>
+            <div style="margin-top:12px; display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn" href="meeting.html">Book a planning call</a>
+              <a class="btn secondary" href="contact.html">Send preferences</a>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerInner">
+      <div class="small">© <span id="y"></span> Unique Experiences Travel</div>
+      <div class="small"><a href="meeting.html" style="text-decoration:underline">Book</a> • <a href="contact.html" style="text-decoration:underline">Contact</a></div>
+    </div>
+  </footer>
+
+  <script>document.getElementById('y').textContent = new Date().getFullYear();</script>
+</body>
+</html>

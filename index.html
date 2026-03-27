@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Unique Experiences Travel — Travel Agent</title>
+  <meta name="description" content="Unique Experiences Travel is a boutique travel agent crafting one-of-a-kind trips, honeymoons, and group adventures." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container headerInner">
+      <a class="brand" href="index.html">
+        <span class="mark" aria-hidden="true"></span>
+        <span>Unique Experiences Travel</span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="services.html">Services</a>
+        <a href="destinations.html">Destinations</a>
+        <a href="meeting.html">Book</a>
+        <a class="cta" href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="kicker"><span class="dot"></span> boutique travel planning • concierge-level support</div>
+        <div class="h1">Trips that feel like stories.</div>
+        <p class="lede">We plan and book unique travel experiences—thoughtful itineraries, vetted stays, and the kind of details that make people say “how did you even find this place?”</p>
+
+        <div class="heroGrid">
+          <div class="panel">
+            <div class="panelPad">
+              <div class="h2" style="margin:0 0 10px">What we do</div>
+              <p class="sub">You tell us your vibe. We handle the research, bookings, and a clean itinerary you can actually use.</p>
+              <div class="statRow">
+                <span class="chip">• Custom itineraries</span>
+                <span class="chip">• Flights + hotels</span>
+                <span class="chip">• Experiences + guides</span>
+                <span class="chip">• Honeymoons</span>
+                <span class="chip">• Groups + retreats</span>
+              </div>
+              <div style="display:flex; gap:10px; flex-wrap:wrap; margin-top:16px">
+                <a class="btn" href="meeting.html">Book a planning call</a>
+                <a class="btn secondary" href="services.html">See services</a>
+              </div>
+              <p class="note" style="margin-top:12px">No pressure call. If you’re just exploring ideas, that’s fine—we’ll still bring options.</p>
+            </div>
+          </div>
+
+          <div class="panel">
+            <div class="panelPad">
+              <div class="h2" style="margin:0 0 8px">Sample “unique” ideas</div>
+              <div class="grid3" style="grid-template-columns:1fr; gap:10px">
+                <div class="card">
+                  <h3>Food-first weekends</h3>
+                  <p>Chef’s counter, markets, one unforgettable reservation, and a day-trip that doesn’t feel touristy.</p>
+                </div>
+                <div class="card">
+                  <h3>Adventure with comfort</h3>
+                  <p>Hikes, water, and views—plus a stay you actually look forward to returning to.</p>
+                </div>
+                <div class="card">
+                  <h3>Slow travel</h3>
+                  <p>2–3 bases, fewer transfers, better mornings, and space for spontaneity.</p>
+                </div>
+              </div>
+              <div style="margin-top:12px">
+                <a class="small" href="destinations.html">Browse destinations →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="h2">How it works</div>
+        <p class="sub">Simple process. Professional execution. Fewer tabs open in your life.</p>
+        <div class="grid3">
+          <div class="card">
+            <h3>1) Quick call</h3>
+            <p>We learn your dates, budget range, comfort level, and “absolutely not” list.</p>
+          </div>
+          <div class="card">
+            <h3>2) Options</h3>
+            <p>You get 2–3 strong directions, with tradeoffs and clear pricing.</p>
+          </div>
+          <div class="card">
+            <h3>3) Book + itinerary</h3>
+            <p>We lock it in and deliver a tidy itinerary (plus backups and local tips).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footerInner">
+      <div class="small">© <span id="y"></span> Unique Experiences Travel</div>
+      <div class="small">Questions? <a href="contact.html" style="text-decoration:underline">Send a message</a></div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
